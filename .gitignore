@@ -1,0 +1,30 @@
+# Entorno virtual
+venv/
+
+# Dataset (pesado)
+lemon-dataset/
+lemon-dataset.zip
+dataset_yolo/
+
+# Modelos entrenados
+runs/
+*.pt
+
+# Outputs en tiempo real
+detecciones.csv
+captura_*.jpg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
